@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "Embodied Agents of Chaos: case reports"
+message: "If you use these case reports or data, please cite the paper."
+type: dataset
+authors:
+  - family-names: "Pekçetin"
+    given-names: "Tuğçe Nur"
+    orcid: "https://orcid.org/0000-0002-4065-5496"
+  - family-names: "Xu"
+    given-names: "Michael F."
+    orcid: "https://orcid.org/0009-0000-2632-2428"
+  - family-names: "Mutlu"
+    given-names: "Bilge"
+    orcid: "https://orcid.org/0000-0002-9456-1495"
+repository-code: "https://github.com/embodied-agents-of-chaos/case-reports"
+url: "https://embodied-agents-of-chaos.github.io/"
+license: CC-BY-4.0
+preferred-citation:
+  type: conference-paper
+  title: "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming"
+  authors:
+    - family-names: "Pekçetin"
+      given-names: "Tuğçe Nur"
+    - family-names: "Xu"
+      given-names: "Michael F."
+    - family-names: "Mutlu"
+      given-names: "Bilge"
+  collection-title: "Proceedings of the 2027 ACM/IEEE International Conference on Human-Robot Interaction"
+  conference:
+    name: "HRI '27"
+    city: "Santa Clara"
+    region: "CA"
+    country: "US"
+  year: 2027
+  isbn: "979-8-4007-2893-8"
+  doi: "10.1145/3833868.3874408"
